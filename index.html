@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMART Goal Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>SMART Goal Tracker</h1>
+  </header>
+
+  <div class="container">
+    <section class="form-section card">
+      <h2>Add a Goal</h2>
+      <form id="goalForm">
+        <input type="text" id="specific" placeholder="Specific (What do you want to achieve?)" required>
+        <input type="text" id="measurable" placeholder="Measurable (How will you measure it?)" required>
+        <input type="text" id="achievable" placeholder="Achievable (Steps to achieve)" required>
+        <input type="text" id="relevant" placeholder="Relevant (Why does it matter?)" required>
+
+        <div class="date-category">
+          <div class="form-group">
+            <label>Start Date</label>
+            <input type="date" id="startDate" required>
+          </div>
+          <div class="form-group">
+            <label>Deadline</label>
+            <input type="date" id="timeBound" required>
+          </div>
+          <div class="form-group">
+            <label>Category</label>
+            <select id="category">
+              <option value="Health">Health</option>
+              <option value="Career">Career</option>
+              <option value="Education">Education</option>
+              <option value="Personal">Personal</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit">Add Goal</button>
+      </form>
+    </section>
+
+    <section class="filters card">
+      <input type="text" id="search" placeholder="Search goals">
+      <select id="filterCategory">
+        <option value="all">All Categories</option>
+        <option value="Health">Health</option>
+        <option value="Career">Career</option>
+        <option value="Education">Education</option>
+        <option value="Personal">Personal</option>
+      </select>
+      <select id="sortBy">
+        <option value="deadline">Sort by Deadline</option>
+        <option value="progress">Sort by Progress</option>
+      </select>
+    </section>
+
+    <section class="reminder-section">
+  <h2>Reminders</h2>
+  <label>Set Daily Reminder Time</label>
+  <input type="time" id="reminderTime">
+  <button id="saveReminder">Save Reminder</button>
+</section>
+
+
+    <section class="goal-list-section card">
+      <h2>Your Goals</h2>
+      <ul id="goalList"></ul>
+    </section>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
